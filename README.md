@@ -1,5 +1,4 @@
 Smart Light-Activated LED Circuit (Feb 2025)     					                 		                                                                  
-https://drive.google.com/file/d/166hP_Petn5M4dFfk6YuLyb5YbUwz1lkd/view?usp=sharing
 
 Components:
 Photoresistor
