@@ -1,12 +1,6 @@
 Smart Light-Activated LED Circuit (Feb 2025)     					                 		                                                                  
 
-Components:
-Photoresistor
-Resistors (Two different values)
-LED
-PN2222 Transistor 
-Female and Jumper Cables
-Power Module
+Components: Photoresistor, resistors, LED's, PN2222 transistors, jumper cables, and a power module.
 
 In this project, I designed a circuit using a photoresistor and a PN2222 transistor to automatically control LEDs based on ambient light levels. The circuit operates 
 on the principle that current follows the path of least resistance. When the photoresistor detects high ambient light, its resistance decreases, allowing current to 
